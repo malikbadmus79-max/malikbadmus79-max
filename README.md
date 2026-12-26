@@ -12,6 +12,14 @@ Open to: entry-level roles in data analysis, BI, ESG and sustainability, climate
 
 ## Featured work
 
+### Property and business intelligence
+
+[![Power BI dashboard: where diaspora buy-to-let still works](https://raw.githubusercontent.com/malikbadmus79-max/diaspora-buy-to-let/main/docs/screenshots/1_answer.png)](https://github.com/malikbadmus79-max/diaspora-buy-to-let)
+
+| Question | Answer | Open |
+|---|---|---|
+| Where in England & Wales does buy-to-let still work for Nigerians abroad? | After the main costs, no typical home in 318 areas both pays 6% a year and beats inflation. The closest, Mansfield, reaches 5.88% | [Repo](https://github.com/malikbadmus79-max/diaspora-buy-to-let) · [Brief](https://github.com/malikbadmus79-max/diaspora-buy-to-let/blob/main/docs/insights_brief.pdf) · [Dashboard](https://github.com/malikbadmus79-max/diaspora-buy-to-let/blob/main/docs/dashboard.pdf) |
+
 ### Energy and policy
 
 [![Power BI dashboard on Nigeria's 11 DisCos](https://raw.githubusercontent.com/malikbadmus79-max/disco-bi/main/docs/screenshots/01_overview.png)](https://github.com/malikbadmus79-max/disco-bi)
@@ -50,11 +58,9 @@ Open to: entry-level roles in data analysis, BI, ESG and sustainability, climate
 
 </details>
 
-Coming soon: a buy-to-let screener for Nigerians abroad, testing 318 local authority areas of England and Wales with a mortgage stress test (Python, DuckDB, SQL Server, Power BI).
-
 ## How I work
 
-- One clear question per project, answered with sources such as NERC, NBS, state budgets and satellite data
+- One clear question per project, answered with sources such as NERC, NBS, HM Land Registry, ONS, state budgets and satellite data
 - Reproducible pipelines in Python and SQL, with automated tests
 - Results checked against published figures, and every limit written down
 - Plain-English briefs and dashboards for non-technical readers
